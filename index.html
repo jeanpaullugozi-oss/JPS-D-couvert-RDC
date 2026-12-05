@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#126b45">
+  <meta name="description" content="JPS DÉCOUVERTE RDC : histoire, géographie, culture et patrimoine de la République démocratique du Congo.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="assets/styles.css">
+  <title>JPS DÉCOUVERTE RDC</title>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="flag" aria-label="Drapeau de la RDC"><span></span></div>
+      <div><strong>JPS DÉCOUVERTE RDC</strong><small id="tagline">Explorer, comprendre et valoriser notre pays</small></div>
+    </div>
+    <button class="icon-button" id="themeToggle" aria-label="Changer le thème" title="Thème clair/sombre">◐</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <p class="eyebrow" id="welcomeEyebrow">BIENVENUE EN RÉPUBLIQUE DÉMOCRATIQUE DU CONGO</p>
+      <h1 id="welcomeTitle">Découvrez la richesse de notre pays</h1>
+      <p id="welcomeText">Une encyclopédie pour explorer l'histoire, les provinces, les cultures, les paysages et les savoirs de la RDC.</p>
+      <div class="hero-actions">
+        <button class="primary" id="exploreButton">Commencer l'exploration</button>
+        <label class="language-control">
+          <span id="languageLabel">Langue</span>
+          <select id="languageSelect" aria-label="Choisir la langue">
+            <option value="fr">Français</option>
+            <option value="ln">Lingala</option>
+            <option value="sw">Swahili</option>
+            <option value="kg">Kikongo ya Leta</option>
+            <option value="lua">Tshiluba</option>
+          </select>
+        </label>
+      </div>
+    </section>
+
+    <section class="section-heading" id="discover">
+      <div><p class="eyebrow" id="discoverEyebrow">EXPLORER</p><h2 id="modulesTitle">Les grandes rubriques</h2></div>
+      <span class="offline-pill"><i></i><span id="offlineLabel">Mode local prêt</span></span>
+    </section>
+
+    <section class="module-grid" id="moduleGrid" aria-live="polite"></section>
+
+    <section class="about-card">
+      <h2 id="aboutTitle">À propos de l'application</h2>
+      <p id="aboutText">JPS DÉCOUVERTE RDC est un projet éducatif et culturel consacré à la République démocratique du Congo. Son ambition est de rendre les connaissances accessibles, y compris hors connexion.</p>
+      <div class="creator">
+        <strong>Ir Jean-Paul Lugozi</strong>
+        <span>Concepteur — Institut supérieur de commerce de Kindu, Maniema</span>
+        <span>WhatsApp : +243 814544642 · +243 977694322</span>
+        <span>johnjohnlugozi@gmail.com</span>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>© <span id="year"></span> JPS DÉCOUVERTE RDC</span><span id="footerText">Connaître la RDC, c'est valoriser son patrimoine.</span></footer>
+  <nav class="bottom-nav" aria-label="Navigation principale">
+    <button class="active" data-target="home"><span>⌂</span><small id="navHome">Accueil</small></button>
+    <button data-target="discover"><span>▦</span><small id="navExplore">Explorer</small></button>
+    <button data-target="about"><span>ⓘ</span><small id="navAbout">À propos</small></button>
+  </nav>
+  <script src="assets/app.js"></script>
+</body>
+</html>

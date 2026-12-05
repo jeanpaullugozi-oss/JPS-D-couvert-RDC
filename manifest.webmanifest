@@ -1,0 +1,10 @@
+{
+  "name": "JPS DÉCOUVERTE RDC",
+  "short_name": "JPS RDC",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f5f7f6",
+  "theme_color": "#126b45",
+  "description": "Découvrez l'histoire, la géographie, la culture et les richesses de la République démocratique du Congo.",
+  "icons": []
+}
